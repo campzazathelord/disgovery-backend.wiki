@@ -1,4 +1,5 @@
 # `disgovery-backend` Modified GTFS Database documentation.
+This database is based on General Transit Feed System with some attributes modified to fit the application we need. See more about GTFS [here](https://gtfs.org/).
 > Currently, this database is not optimised for our application. Unused parameters will be removed after we come up with concrete specifications.
 
 ## `agency`
