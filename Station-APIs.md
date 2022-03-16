@@ -31,11 +31,11 @@ The response is the type of `NearbyStation[]`.
 
 | Key           | Data type             | Required | Description                                                            |
 | ------------- | --------------------- | -------- | ---------------------------------------------------------------------- |
-| `name`        | `Name`                | yes      | Name of the nearby station                                             |
+| `name`        | [`Name`](#type-name)                | yes      | Name of the nearby station                                             |
 | `id`          | `string`              | yes      | Stop ID of the nearby station                                          |
 | `code`        | `string`              | yes      | Stop code of the nearby station                                        |
-| `coordinates` | `Coordinates`         | yes      | Coordinates of the nearby station                                      |
-| `lines`       | `NearbyStationLine[]` | yes      | Coordinates of the nearby station                                      |
+| `coordinates` | [`Coordinates`](#type-coordinates)         | yes      | Coordinates of the nearby station                                      |
+| `lines`       | [`NearbyStationLine[]`](#type-nearbystationline) | yes      | Coordinates of the nearby station                                      |
 | `distance`    | `number`              | yes      | Distance in metres from the supplied coordinates to the nearby station |
 
 ### Type `Name`
@@ -58,11 +58,11 @@ The response is the type of `NearbyStation[]`.
 | ------------- | ---------------------------------------------------------- | -------- | ------------------------------------------------------------------------------------------------- |
 | `route_id`    | `string`                                                   | yes      | Route ID of the line                                                                              |
 | `trip_id`     | `string`                                                   | yes      | Trip ID of the line                                                                               |
-| `route_name`  | `RouteName`                                                | yes      | The name of the route                                                                             |
+| `route_name`  | [`RouteName`](#type-routename)                                                | yes      | The name of the route                                                                             |
 | `route_type`  | `enum('0', '1', '2', '3', '4', '5', '6', '7', '11', '12')` | yes      | The type of the route. See `routes.route_type` in the database documentation for more information |
 | `route_color` | `string`                                                   | yes      | Hexadecimal code of the colour of the route                                                       |
 | `headsign`    | `string`                                                   | yes      | The headsign of the trip                                                                          |
-| `destination` | `NearbyStationLineDestination`                             | yes      | The destination of the trip                                                                       |
+| `destination` | [`NearbyStationLineDestination`](#type-nearbystationlinedestination)                             | yes      | The destination of the trip                                                                       |
 
 ### Type `RouteName`
 
@@ -75,7 +75,7 @@ The response is the type of `NearbyStation[]`.
 
 | Key    | Data type | Required | Description                          |
 | ------ | --------- | -------- | ------------------------------------ |
-| `name` | `Name`    | yes      | Name of the destination station      |
+| `name` | [`Name`](#type-name)    | yes      | Name of the destination station      |
 | `id`   | `string`  | yes      | Stop ID of the destination station   |
 | `code` | `string`  | yes      | Stop code of the destination station |
 
