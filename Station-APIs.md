@@ -70,6 +70,7 @@ The response is the type of `NearbyStation[]`.
 | `route_color` | `string`                                                             | yes      | Hexadecimal code of the colour of the route                                                       |
 | `headsign`    | `string`                                                             | yes      | The headsign of the trip                                                                          |
 | `destination` | [`NearbyStationLineDestination`](#type-nearbystationlinedestination) | yes      | The destination of the trip                                                                       |
+| `arriving_in` | `number`                                                             | yes      | The duration, in seconds, that the next train or bus will arrive                                  |
 
 ### Type `RouteName`
 
